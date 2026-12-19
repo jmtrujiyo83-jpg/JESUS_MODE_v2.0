@@ -1,0 +1,124 @@
+{
+  "name": "JESUS_MODE v2.0 — Canonical Operating System Notebook",
+  "version": "2.0.0",
+  "status": "local import-ready HTML package, OneNote not created",
+  "sections": [
+    "00 Governance",
+    "01 Core Kernel",
+    "02 Cognitive Stack",
+    "03 Execution Engine",
+    "04 PKI and Identity",
+    "05 macOS Engineering",
+    "06 Quick Start",
+    "07 History and Provenance"
+  ],
+  "pages": [
+    {
+      "id": "JM2-001",
+      "section": "00 Governance",
+      "title": "00 Canonical Index",
+      "file": "JM2-001.html",
+      "sha256": "2fcb343d121d7b9fcacc22be209664c06659618f8cadbfeead4b9b701863857e"
+    },
+    {
+      "id": "JM2-002",
+      "section": "00 Governance",
+      "title": "01 Section Registry",
+      "file": "JM2-002.html",
+      "sha256": "82f7b5423a425c4bde3565aa097ddcd643e7aa73ec82c6792701de5f9fc25c38"
+    },
+    {
+      "id": "JM2-003",
+      "section": "00 Governance",
+      "title": "02 Change and Integrity Policy",
+      "file": "JM2-003.html",
+      "sha256": "924c1ea3c64fea12fbfb24940ca0228f1bd77bcaf1e037250f20ecb8a142c314"
+    },
+    {
+      "id": "JM2-004",
+      "section": "01 Core Kernel",
+      "title": "00 Master Prompt",
+      "file": "JM2-004.html",
+      "sha256": "d2754bf651bef78a3e0b4b78fc9c8aeead47d35187a2264c2a7d4be47aea84d1"
+    },
+    {
+      "id": "JM2-005",
+      "section": "01 Core Kernel",
+      "title": "01 Operating Contract",
+      "file": "JM2-005.html",
+      "sha256": "d6b7df0eed79f8cba55faa5156b2460947c32857cdb5a9465dc3b8358c27c5ae"
+    },
+    {
+      "id": "JM2-006",
+      "section": "02 Cognitive Stack",
+      "title": "00 Cognitive Methods",
+      "file": "JM2-006.html",
+      "sha256": "014120a1ea530bc3449528f87e3ceba142ad098c12910d3539bbf7a2b18d77e6"
+    },
+    {
+      "id": "JM2-007",
+      "section": "03 Execution Engine",
+      "title": "00 Execution Lifecycle",
+      "file": "JM2-007.html",
+      "sha256": "4a83505de69d0a8802e223925ee6687a519c91866ba4fdeb70cd4bcdc6dc6931"
+    },
+    {
+      "id": "JM2-008",
+      "section": "03 Execution Engine",
+      "title": "01 Verification Templates",
+      "file": "JM2-008.html",
+      "sha256": "368b41168578ec98a063c0f253477532e98fc7057ba5b212e50027bb1e2ea417"
+    },
+    {
+      "id": "JM2-009",
+      "section": "04 PKI and Identity",
+      "title": "00 Architecture and Lifecycle",
+      "file": "JM2-009.html",
+      "sha256": "9fb1ac9faf37b36f04a17c0221e29f252b529511aa13ced9f59bc4fb039d5cfd"
+    },
+    {
+      "id": "JM2-010",
+      "section": "04 PKI and Identity",
+      "title": "01 Read Only Diagnostic Playbook",
+      "file": "JM2-010.html",
+      "sha256": "ca9f13871274f8f4c53c36839a2881b6d1f810de8f242b3560a561d08e18bbe2"
+    },
+    {
+      "id": "JM2-011",
+      "section": "05 macOS Engineering",
+      "title": "00 Storage and Recovery Architecture",
+      "file": "JM2-011.html",
+      "sha256": "65723b40816c8ccc7f209b58dd9a205f5a9193fdc18d77f813c97dbceddb4f85"
+    },
+    {
+      "id": "JM2-012",
+      "section": "05 macOS Engineering",
+      "title": "01 Read Only macOS Diagnostics",
+      "file": "JM2-012.html",
+      "sha256": "b6b079f00c7c5f9481e801cfe57327d5f4017f3aaa67b189bb6965779668b191"
+    },
+    {
+      "id": "JM2-013",
+      "section": "06 Quick Start",
+      "title": "00 Operator Guide",
+      "file": "JM2-013.html",
+      "sha256": "8ebf0ecc88f01c71921686323f008c188568d180dc357b1d26b76085cfd088ce"
+    },
+    {
+      "id": "JM2-014",
+      "section": "07 History and Provenance",
+      "title": "00 Historical Record",
+      "file": "JM2-014.html",
+      "sha256": "ffac913181f6b315189f4c6afd79bab918e3e0df56b53924be0a66c8e7e0e7cb"
+    },
+    {
+      "id": "JM2-015",
+      "section": "07 History and Provenance",
+      "title": "01 Safety Rails",
+      "file": "JM2-015.html",
+      "sha256": "e7750532b4f2f9511ec6e3fa868d7acf858051d0d6756763c47fc661d31476df"
+    }
+  ],
+  "authoritative_master": "JM2-004",
+  "safety": "JM2-015"
+}

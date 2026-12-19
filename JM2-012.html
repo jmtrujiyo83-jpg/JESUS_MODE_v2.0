@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>01 Read Only macOS Diagnostics</title><style>body{font:16px/1.55 system-ui;max-width:900px;margin:3rem auto;padding:0 1rem;color:#17212b}h1,h2{color:#14365b}pre{background:#eef2f6;padding:1rem;overflow:auto}a{color:#0759a5}</style><nav><a href="index.html">Canonical Index</a></nav><small>JM2-012 | 05 macOS Engineering | v2.0.0</small><h1>macOS Diagnostics (Read Only)</h1><p>Run on the intended Mac in Warp, Terminal, or an equivalent shell; no modifications are performed by these commands.</p><pre><code>sw_vers
+uname -m
+diskutil list
+diskutil apfs list
+tmutil listlocalsnapshots /
+security list-keychains -d user
+security default-keychain -d user
+security find-identity -v
+profiles status -type enrollment
+</code></pre><p>Interpretation: missing keychain in a search list does not prove file deletion. Identity count is not a substitute for evaluating key usage and private-key access. Snapshot listing does not establish restorable full-device coverage. Device enrollment status alone does not prove Platform SSO.</p><h2>Platform SSO investigation</h2><p>Verify compatible OS, installed SSO extension, MDM-delivered Extensible SSO configuration, intended identity provider, registration of device and user, authentication method, and actual sign-in results. Review relevant system logs with privacy redaction. Certificate chain validation is a separate signal, never proof of SSO operation.</p><h2>Escalation gates</h2><p>Before any keychain reset, trust edit, certificate import, disk repartition, OS reinstall, or tenant enrollment change: require approved target, backup validation, explicit authorization, impact estimate, and rollback or recovery plan. Do not run destructive historical scripts as diagnostics.</p></html>
